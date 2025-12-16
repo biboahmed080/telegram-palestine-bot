@@ -4,7 +4,8 @@ import telebot
 from telebot.types import InlineKeyboardMarkup, InlineKeyboardButton
 import random
 
-TOKEN = "7664145440:AAFO8N83ZVmjnLuU5PoaYaJUAfBFNcC8ihM"
+import os
+TOKEN = os.getenv("BOT_TOKEN")
 
 bot = telebot.TeleBot(TOKEN)
 
@@ -98,3 +99,4 @@ def handle(call):
 
 print("Bot is running...")
 bot.infinity_polling()
+
